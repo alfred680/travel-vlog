@@ -62,4 +62,13 @@
     font-style:italic;
     
 }
+.paragraph {
+    display: flex;
+    justify-content: center; 
+    padding: 20px;
+}
+.texthead {
+    max-width: 800px; 
+    text-align: center; 
+}
 
